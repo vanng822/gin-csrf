@@ -3,7 +3,7 @@ module github.com/vanng822/gin-csrf
 go 1.26.10
 
 require (
-	github.com/gin-contrib/sessions v1.1.4
+	github.com/gin-contrib/sessions v1.1.7
 	github.com/gin-gonic/gin v1.13.0
 	github.com/stretchr/testify v1.12.1
 )
